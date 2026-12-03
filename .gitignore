@@ -1,0 +1,10 @@
+# Maven build output
+target/
+*.class
+
+# Fichiers temporaires de classpath
+cp.txt
+
+# Fichiers divers
+*.log
+.DS_Store
